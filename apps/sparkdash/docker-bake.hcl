@@ -12,7 +12,7 @@ variable "VERSION" {
 
 variable "REVISION" {
   // renovate: datasource=git-refs depName=https://github.com/MiaAI-Lab/sparkDash branch=main
-  default = "1a728d0fecb86f996f4bb61d726fa2bde6fa6b0e"
+  default = "e9504e532b8b1c865bfe8314ee25dedd45d860a2"
 }
 
 variable "SOURCE" {
